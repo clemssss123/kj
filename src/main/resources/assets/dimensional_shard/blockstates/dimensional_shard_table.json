@@ -1,0 +1,6 @@
+
+{
+  "variants": {
+    "": { "model": "dimensional_shard:block/dimensional_shard_table" }
+  }
+}

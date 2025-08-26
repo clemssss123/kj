@@ -1,0 +1,5 @@
+
+{
+  "parent": "block/cube_all",
+  "textures": { "all": "dimensional_shard:block/dimensional_shard_table" }
+}
